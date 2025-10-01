@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Software de Consultorio Médico</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- FontAwesome para iconos -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <style>
+    body {
+      background-color: #c1aee1;
+      padding-top: 30px;
+      padding-bottom: 30px;
+    }
+
+    a.menu-link {
+      font-weight: 700;
+      color: #000;
+      border-radius: 6px;
+      padding: 8px 14px;
+      border: 2px solid #000;
+      transition: background-color 0.3s, color 0.3s;
+      display: inline-block;
+    }
+
+    a.menu-link.inicio        { background-color: #4CAF50; color: white; }
+    a.menu-link.cita          { background-color: #9C27B0; color: white; }
+    a.menu-link.paciente      { background-color: #A1887F; color: white; }
+    a.menu-link.consultorio   { background-color: #CE93D8; color: black; }
+    a.menu-link.empleado      { background-color: #F44336; color: white; }
+    a.menu-link.medicamento   { background-color: #FFEB3B; color: black; }
+    a.menu-link.tratamiento   { background-color: #6A1B9A; color: white; }
+    a.menu-link.medico        { background-color: #2196F3; color: white; }
+
+    a.menu-link:hover {
+      filter: brightness(85%);
+      color: white !important;
+      text-decoration: none;
+    }
+
+    /* Barra de búsqueda personalizada */
+    .search-input {
+      max-width: 250px;
+    }
+
+    /* Sidebar derecho */
+    .sidebar-right {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+      z-index: 1050;
+    }
+
+    .sidebar-right .icons img {
+      width: 32px;
+      height: 32px;
+      cursor: pointer;
+    }
+
+    .language-select {
+      font-size: 14px;
+      padding: 5px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Menú superior y barra búsqueda -->
+  <header class="container">
+    <div class="d-flex flex-wrap justify-content-center align-items-center gap-3">
+      <!-- Links del menú -->
+      <nav class="d-flex flex-wrap gap-2 justify-content-center flex-grow-1">
+        <a href="https://www.ferrari.com/es-ES" target="_blank" class="menu-link inicio">Inicio</a>
+        <a href="agendarcita.html" target="_blank" class="menu-link cita">Cita</a>
+        <a href="https://www.ferrari.com/es-ES" target="_blank" class="menu-link paciente">Paciente</a>
+        <a href="https://www.ferrari.com/es-ES" target="_blank" class="menu-link consultorio">Consultorio</a>
+        <a href="https://www.ferrari.com/es-ES" target="_blank" class="menu-link empleado">Empleado</a>
+        <a href="https://www.ferrari.com/es-ES" target="_blank" class="menu-link medicamento">Medicamentos</a>
+        <a href="https://www.ferrari.com/es-ES" target="_blank" class="menu-link tratamiento">Tratamiento</a>
+        <a href="https://www.ferrari.com/es-ES" target="_blank" class="menu-link medico">Médico</a>
+      </nav>
+
+      <!-- Barra de búsqueda -->
+      <form class="d-flex" role="search" onsubmit="return false;">
+        <input class="form-control search-input" type="search" placeholder="Buscar 🔍" aria-label="Buscar" />
+      </form>
+    </div>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="container text-center my-5">
+    <!-- Logo superior -->
+    <div class="mx-auto mb-4" style="max-width: 150px;">
+      <img src="../IMAGENES/Logo - copia.png" alt="Logo superior del consultorio"
+           class="img-fluid rounded shadow-sm"
+           style="aspect-ratio: 1 / 1; object-fit: contain; background: white; padding: 10px; border: 2px solid #000;" />
+    </div>
+
+    <h1 class="mb-4">Optimiza la Gestión de tu Salud</h1>
+
+    <!-- Logo inferior -->
+    <div class="mx-auto" style="max-width: 150px;">
+      <img src="../IMAGENES/Logo - copia (2).png" alt="Logo inferior del sistema"
+           class="img-fluid rounded shadow-sm"
+           style="aspect-ratio: 1 / 1; object-fit: contain; background: white; padding: 10px; border: 2px solid #000;" />
+    </div>
+  </main>
+
+  <!-- Sidebar derecho con iconos sociales y selector de idiomas -->
+  <aside class="sidebar-right">
+    <div class="icons d-flex gap-2">
+      <a href="https://wa.me/1234567890" target="_blank" aria-label="WhatsApp">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" />
+      </a>
+      <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" />
+      </a>
+    </div>
+    <select class="language-select" aria-label="Selector de idioma">
+      <option>Selección de Idiomas</option>
+      <option>Español</option>
+      <option>English</option>
+      <option>Français</option>
+    </select>
+  </aside>
+
+  <!-- Bootstrap JS Bundle con Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

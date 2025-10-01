@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MAQUETACIÓN HTML SENA</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    body {
+      background-color: mediumpurple;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    h1 {
+      color: darkolivegreen;
+    }
+    h3 {
+      color: darkblue;
+      margin-bottom: 0.5rem;
+    }
+    /* Personalización menú para colores de links */
+    .nav-link.inicio {
+      background-color: #4CAF50;
+      color: white !important;
+      border-radius: 0.375rem;
+      font-weight: 700;
+    }
+    .nav-link.caracteristicas {
+      background-color: #CE93D8;
+      border-radius: 0.375rem;
+      font-weight: 700;
+      color: black !important;
+    }
+    .nav-link.elegirnos {
+      background-color: #A1887F;
+      border-radius: 0.375rem;
+      font-weight: 700;
+      color: black !important;
+    }
+    .nav-link.clientes {
+      background-color: #6A1B9A;
+      color: white !important;
+      border-radius: 0.375rem;
+      font-weight: 700;
+    }
+    .nav-link.contactos {
+      background-color: #64B5F6;
+      border-radius: 0.375rem;
+      font-weight: 700;
+      color: black !important;
+    }
+    .nav-link.precios {
+      background-color: #FFFFFF;
+      border-radius: 0.375rem;
+      font-weight: 700;
+      color: black !important;
+      border: 1px solid black;
+    }
+    .nav-link:hover {
+      filter: brightness(85%);
+      color: white !important;
+    }
+    /* Botón iniciar sesión */
+    .btn-login {
+      background-color: #2196F3;
+      border: 2px solid #000;
+      font-weight: 700;
+      color: white !important;
+      border-radius: 0.375rem;
+      transition: all 0.3s ease-in-out;
+    }
+    .btn-login:hover {
+      filter: brightness(85%);
+      color: white !important;
+    }
+    /* Noticias */
+    .noti1 {
+      background-color: #ccc;
+      padding: 10px;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      border-radius: 6px;
+    }
+    .noti1 img {
+      max-width: 80px;
+      margin-right: 10px;
+      border-radius: 4px;
+    }
+    /* Sidebar derecha */
+    .sidebar-right {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+      z-index: 1000;
+    }
+    .sidebar-right .icons a img {
+      width: 30px;
+      height: 30px;
+      cursor: pointer;
+    }
+    .sidebar-right .icons {
+      display: flex;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar responsive -->
+  <nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="../IMAGENES/Logo.png" alt="Logo" style="max-width: 150px;" />
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu"
+        aria-controls="navbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3">
+          <li class="nav-item"><a class="nav-link inicio" href="https://www.ferrari.com/es-ES" target="_blank">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link caracteristicas" href="https://www.ferrari.com/es-ES" target="_blank">Características</a></li>
+          <li class="nav-item"><a class="nav-link elegirnos" href="https://www.ferrari.com/es-ES" target="_blank">Por qué elegirnos</a></li>
+          <li class="nav-item"><a class="nav-link clientes" href="https://www.ferrari.com/es-ES" target="_blank">Clientes</a></li>
+          <li class="nav-item"><a class="nav-link contactos" href="https://www.ferrari.com/es-ES" target="_blank">Contactos</a></li>
+          <li class="nav-item"><a class="nav-link precios" href="https://www.ferrari.com/es-ES" target="_blank">Precios</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-3">
+          <a href="login.html" class="btn btn-login">Iniciar sesión</a>
+          <i class="fas fa-search fs-4 text-dark" title="Buscar" style="cursor:pointer;"></i>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Video -->
+  <section class="container bg-white rounded-3 shadow my-5 p-4" style="max-width: 800px;">
+    <iframe src="https://www.youtube.com/embed/39cdrSDBn24?si=ivsil-ki1jMnoL_F" title="Video YouTube" frameborder="0" allowfullscreen
+      class="w-100 rounded-3" style="height: 315px;"></iframe>
+  </section>
+
+  <!-- Noticias -->
+  <section class="container bg-white rounded-3 shadow my-5 p-4" style="max-width: 800px;">
+    <h1 class="text-center mb-4">NOTICIAS</h1>
+
+    <div class="noti1">
+      <img src="../IMAGENES/sena.png" alt="Noticia" />
+      <div>
+        <h3>NOTICIA DE PRUEBA</h3>
+        <p>Noti Académia Manizales</p>
+      </div>
+    </div>
+
+    <div class="noti1">
+      <img src="../IMAGENES/sena.png" alt="Noticia" />
+      <div>
+        <h3>NOTICIA DE PRUEBA</h3>
+        <p>Noti Académia Manizales</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sidebar derecha -->
+  <div class="sidebar-right">
+    <div class="icons">
+      <a href="https://wa.me/573001234567" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" />
+      </a>
+      <a href="https://facebook.com" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" />
+      </a>
+    </div>
+
+    <select class="form-select form-select-sm language-select" aria-label="Selección de Idiomas" style="width: 160px;">
+      <option selected>Selección de Idiomas</option>
+      <option value="es">Español</option>
+      <option value="en">English</option>
+      <option value="fr">Français</option>
+    </select>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
